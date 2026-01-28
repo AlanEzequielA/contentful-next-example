@@ -1,0 +1,51 @@
+.pdpImageGallery {
+    display: flex;
+    gap: 1rem;
+}
+
+.pdpThumbnails {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.pdpThumbnail {
+    width: 80px;
+    height: 80px;
+    border: 2px solid transparent;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    cursor: pointer;
+    background: none;
+    padding: 0;
+    transition: border-color 0.2s;
+}
+
+.pdpThumbnail:hover {
+    border-color: #007bff;
+}
+
+.pdpThumbnail.active {
+    border-color: #007bff;
+}
+
+.pdpImageMain {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+
+@media (max-width: 768px) {
+    .pdpImageGallery {
+        flex-direction: column-reverse;
+    }
+
+    .pdpThumbnails {
+        flex-direction: row;
+        overflow-x: auto;
+    }
+}

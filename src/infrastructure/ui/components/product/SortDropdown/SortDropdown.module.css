@@ -1,0 +1,64 @@
+.sortDropdownContainer {
+    position: relative;
+    display: inline-block;
+    font-family: inherit;
+}
+
+.sortTrigger {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    color: #666;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px;
+    user-select: none;
+}
+
+.sortTrigger:hover {
+    color: #333;
+}
+
+.sortIcon {
+    display: flex;
+    align-items: center;
+}
+
+.sortMenu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: white;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    padding: 8px 0;
+    min-width: 200px;
+    z-index: 50;
+    border: 1px solid #eee;
+}
+
+.sortOption {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 10px 16px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.sortOption:hover {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.sortOption.active {
+    color: #000;
+    font-weight: 700;
+    background-color: #f9f9f9;
+}

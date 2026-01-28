@@ -1,0 +1,53 @@
+/* Load More Button Styles */
+
+.loadMoreContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin: 3rem 0;
+  padding: 2rem 0;
+}
+
+.loadMoreBtn {
+  background-color: #00a650;
+  color: white;
+  border: none;
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 150px;
+}
+
+.loadMoreBtn:hover:not(:disabled) {
+  background-color: #008f44;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 166, 80, 0.3);
+}
+
+.loadMoreBtn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.loadMoreBtn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.loadMoreInfo {
+  color: #666;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .loadMoreBtn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+

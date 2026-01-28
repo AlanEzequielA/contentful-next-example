@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://hexshop.com/sitemap.xml
+
+# Disallow admin or internal routes if any
+# Disallow: /admin
+# Disallow: /api

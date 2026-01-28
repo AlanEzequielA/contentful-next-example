@@ -1,0 +1,11 @@
+.searchSection {
+  padding: 16px 0;
+}
+.title { font-size: 1.25rem; margin-bottom: 8px; }
+.productsContainer { margin-top: 16px; }
+.loadingState,
+.errorState,
+.emptyState { text-align: center; padding: 24px; color: #666; }
+.errorState { color: #dc3545; }
+.redirectContainer { margin-top: 16px; text-align: center; }
+.redirectButton { padding: 8px 12px; border-radius: 6px; text-decoration: none; }

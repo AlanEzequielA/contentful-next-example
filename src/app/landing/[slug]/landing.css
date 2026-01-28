@@ -1,0 +1,8 @@
+/* Landing Page Container */
+.landing-page {
+    min-height: 100vh;
+    margin: 0 auto;
+    max-width: 1320px;
+    width: 100%;
+}
+

@@ -1,0 +1,37 @@
+.bannerCarousel {
+  padding: 16px 0;
+}
+.title {
+  font-size: 1.25rem;
+  margin: 0 0 12px 0;
+}
+.bannersGrid {
+  display: grid;
+  gap: 12px;
+}
+.bannerCard {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  min-height: 120px;
+}
+.bannerImage {
+  object-fit: cover;
+}
+.bannerOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 12px;
+}
+.bannerTitle {
+  color: #fff;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+}
+.bannerAction {
+  margin-left: auto;
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+}

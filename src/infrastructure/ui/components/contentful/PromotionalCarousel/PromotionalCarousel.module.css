@@ -1,0 +1,17 @@
+.promotionalCarousel { padding: 16px 0; }
+.headerImage { position: relative; height: 200px; border-radius: 8px; overflow: hidden; }
+.headerImageContent { object-fit: cover; }
+.title { margin-top: 12px; font-size: 1.25rem; }
+.tabsContainer { margin-top: 12px; }
+.tabsNav { display:flex; gap:8px; border-bottom: 2px solid #e0e0e0; }
+.tab { padding:8px 12px; border-radius:6px 6px 0 0; border: none; background: none; cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -2px; }
+.tabActive { color:#007bff; border-bottom-color: #007bff; font-weight: 600; }
+.tabInactive { color:#666; }
+.tab:hover { color: #007bff; }
+.tabContent { margin-top: 12px; min-height: 300px; }
+.loadingState,
+.errorState,
+.emptyState { text-align: center; padding: 24px; color: #666; }
+.errorState { color: #dc3545; }
+.redirectContainer { margin-top: 12px; text-align: center; }
+.redirectButton { padding:8px 12px; border-radius:6px; text-decoration:none; }

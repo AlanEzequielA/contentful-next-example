@@ -1,0 +1,23 @@
+.pdpBreadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.pdpBreadcrumb a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.pdpBreadcrumb a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+.pdpBreadcrumb span {
+    color: #333;
+}

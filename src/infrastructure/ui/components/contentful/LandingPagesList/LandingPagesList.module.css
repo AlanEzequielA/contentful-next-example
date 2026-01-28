@@ -1,0 +1,99 @@
+/* Archivo de estilos para LandingPagesList */
+.landingPagesSection {
+    width: 100%;
+    padding: 3rem 1rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.landingPagesContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.landingPagesContainer h2 {
+    color: white;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    font-weight: 700;
+}
+
+.landingPagesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.landingPageCard {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+}
+
+.landingPageCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.landingCardImage {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    background: #f0f0f0;
+}
+
+.landingCardContent {
+    padding: 1.5rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.landingCardContent h3 {
+    font-size: 1.5rem;
+    margin: 0 0 0.5rem 0;
+    color: #333;
+    font-weight: 600;
+}
+
+.landingCardContent p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0 0 1rem 0;
+    flex: 1;
+}
+
+.landingCardCta {
+    color: #667eea;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.landingPageCard:hover .landingCardCta {
+    color: #764ba2;
+}
+
+@media (max-width: 768px) {
+    .landingPagesContainer h2 {
+        font-size: 1.75rem;
+        margin-bottom: 2rem;
+    }
+
+    .landingPagesGrid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .landingCardImage {
+        height: 180px;
+    }
+}
+

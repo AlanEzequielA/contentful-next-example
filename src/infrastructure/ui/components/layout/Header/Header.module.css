@@ -1,0 +1,63 @@
+/* Header Styles */
+
+.mainHeader {
+  background-color: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.headerContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #000;
+}
+
+.mainNav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.mainNav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.mainNav a:hover {
+  color: #000;
+}
+
+.cartIcon {
+  position: relative;
+  font-size: 1.5rem;
+}
+
+.cartCount {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #ff0000;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: bold;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+

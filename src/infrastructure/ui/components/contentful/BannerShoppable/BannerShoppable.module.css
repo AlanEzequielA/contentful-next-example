@@ -1,0 +1,17 @@
+.bannerShoppable { padding: 16px 0; }
+.bannerContainer { position: relative; min-height: 300px; height: 300px; border-radius: 8px; overflow: hidden; }
+.bannerImage { object-fit: cover; }
+.contentOverlay { position: absolute; inset: 0; display:flex; align-items:center; padding: 20px; }
+.bannerTitle { font-size: 1.5rem; color: inherit; }
+.bannerDescription { margin-top: 8px; color: inherit; }
+.ctaButton { display:inline-block; margin-top: 12px; padding: 8px 12px; border-radius:6px; text-decoration:none; }
+.productsSection { margin-top: 16px; }
+.productsTitle { font-size: 1.25rem; margin-bottom: 12px; }
+.loadingState,
+.errorState,
+.emptyState { text-align: center; padding: 24px; color: #666; }
+.errorState { color: #dc3545; }
+
+@media (max-width: 768px) {
+  .bannerContainer { height: 300px; }
+}

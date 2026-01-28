@@ -1,0 +1,119 @@
+/* PDP-specific styles */
+.pdp-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.pdp-breadcrumb {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.pdp-breadcrumb a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.pdp-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.pdp-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.pdp-image-gallery {
+  display: flex;
+  gap: 16px;
+}
+
+.pdp-thumbnails {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100px;
+}
+
+.pdp-thumbnail {
+  border: 2px solid transparent;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  background: white;
+  padding: 0;
+  transition: border-color 0.2s;
+}
+
+.pdp-thumbnail:hover {
+  border-color: #ddd;
+}
+
+.pdp-thumbnail.active {
+  border-color: #000;
+}
+
+.pdp-image-main {
+  flex: 1;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pdp-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.pdp-details h1 {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.pdp-price {
+  font-size: 28px;
+  font-weight: bold;
+  color: #000;
+}
+
+.pdp-description {
+  line-height: 1.6;
+  color: #333;
+}
+
+.pdp-info {
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pdp-info p {
+  margin: 0;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .pdp-content {
+    grid-template-columns: 1fr;
+  }
+
+  .pdp-image-gallery {
+    flex-direction: column-reverse;
+  }
+
+  .pdp-thumbnails {
+    flex-direction: row;
+    width: 100%;
+  }
+}

@@ -1,0 +1,173 @@
+/* Archivo de estilos para BannerSection */
+.bannerSection {
+    width: 100%;
+    margin: 2rem 0;
+}
+
+.bannerContainer {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.skinny .bannerContainer {
+    min-height: 120px;
+    height: 120px;
+}
+
+.default .bannerContainer {
+    min-height: 400px;
+    height: 400px;
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .default .bannerContainer {
+        height: 350px;
+    }
+}
+
+.bannerImageWrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.bannerImage {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.textContent {
+    position: absolute;
+    z-index: 2;
+    padding: 2rem;
+    max-width: 600px;
+}
+
+.textContent[data-position="left"],
+.textContent[data-position="top-left"],
+.textContent[data-position="bottom-left"] {
+    left: 0;
+    text-align: left;
+}
+
+.textContent[data-position="center"],
+.textContent[data-position="top-center"],
+.textContent[data-position="bottom-center"] {
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+}
+
+.textContent[data-position="right"],
+.textContent[data-position="top-right"],
+.textContent[data-position="bottom-right"] {
+    right: 0;
+    text-align: right;
+}
+
+.textContent[data-position="top-left"],
+.textContent[data-position="top-center"],
+.textContent[data-position="top-right"] {
+    top: 2rem;
+}
+
+.textContent[data-position="left"],
+.textContent[data-position="center"],
+.textContent[data-position="right"] {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.textContent[data-position="center"] {
+    transform: translate(-50%, -50%);
+}
+
+.textContent[data-position="bottom-left"],
+.textContent[data-position="bottom-center"],
+.textContent[data-position="bottom-right"] {
+    bottom: 2rem;
+}
+
+.bannerTitle {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.bannerTitle h1,
+.bannerTitle h2,
+.bannerTitle h3 {
+    margin: 0;
+}
+
+.bannerDescription {
+    font-size: 1.125rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.bannerAction {
+    display: inline-block;
+    padding: 0.875rem 2rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.bannerAction:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.termsAndConditions {
+    position: absolute;
+    bottom: 0.5rem;
+    right: 1rem;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.8);
+    z-index: 2;
+}
+
+.skinny .bannerTitle {
+    font-size: 1.5rem;
+}
+
+.skinny .bannerDescription {
+    font-size: 1rem;
+}
+
+.skinny .textContent {
+    padding: 1rem 2rem;
+}
+
+@media (max-width: 768px) {
+    .bannerTitle {
+        font-size: 1.5rem;
+    }
+
+    .bannerDescription {
+        font-size: 1rem;
+    }
+
+    .textContent {
+        padding: 1rem;
+        max-width: 90%;
+    }
+
+    .default .bannerContainer {
+        min-height: 300px;
+        height: 300px;
+    }
+
+    .skinny .bannerContainer {
+        height: 100px;
+    }
+}
+
